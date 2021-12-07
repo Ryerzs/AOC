@@ -23,40 +23,6 @@ def main():
     print(fuel_cost_2, mid_2)
     print(round(mid_2))
 
-    y = [calc_fuel_2(i, data) for i in range(3)]
-    c = y[0]
-    b = 2*y[1] -3*c/2 - y[2]/2
-    a = y[1] -b -c
-    mid = -b/(2*a)
-    print(mid)
-
-    # fuel_cost_1_1 = calc_fuel_all(data, calc_fuel_1_na, mi, ma)
-    # fuel_cost_1_2 = calc_fuel_all(data, calc_fuel_1_n, mi, ma)
-    # x = [fuel_cost_1_1[i][0] for i in range(len(fuel_cost_1_1))]
-    # y = [fuel_cost_1_1[i][1] for i in range(len(fuel_cost_1_1))]
-    # plt.plot(x, y)
-    # x = [fuel_cost_1_2[i][0] for i in range(len(fuel_cost_1_2))]
-    # y = [fuel_cost_1_2[i][1] for i in range(len(fuel_cost_1_2))]
-    # plt.plot(x, y)
-    # plt.savefig("plot_star_1.pdf")
-    # plt.close()
-
-    # fuel_cost_2_1 = calc_fuel_all(data, calc_fuel_2_na, mi, ma)
-    # fuel_cost_2_2 = calc_fuel_all(data, calc_fuel_2_n, mi, ma)
-    # x = [fuel_cost_2_1[i][0] for i in range(len(fuel_cost_2_1))]
-    # y = [fuel_cost_2_1[i][1] for i in range(len(fuel_cost_2_1))]
-    # plt.plot(x, y)
-    # x = [fuel_cost_2_2[i][0] for i in range(len(fuel_cost_2_2))]
-    # y = [fuel_cost_2_2[i][1] for i in range(len(fuel_cost_2_2))]
-    # plt.plot(x, y)
-    # plt.savefig("plot_star_2.pdf")
-    # plt.close()
-
-    # print(fuel_cost_1, mid_1)
-    # print(round(mid_1))
-    # print(fuel_cost_2, mid_2)
-    # print(round(mid_2))
-
     dt = time.time() - start_time
     print(dt)
 
