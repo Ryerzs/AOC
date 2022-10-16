@@ -12,11 +12,16 @@ class Instructions():
 
 class Intervall():
     def __init__(self, lower, upper):
-        self.lower = lower
-        self.upper = upper
+        self.intervall = [lower, upper]
+    
+    def get_lower(self):
+        return self.intervall[0]
+
+    def get_upper(self):
+        return self.intervall[1]
 
     def __str__(self):
-        return f'{self.lower}..{self.upper}'
+        return f'{self.get_lower()}..{self.get_upper()}'
 
     def __repr__(self):
         return str(self)

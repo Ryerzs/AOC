@@ -44,12 +44,20 @@ def get_data(path):
 def star1(instructions):
     boxes = []
     boxes.append(create_box_from_instruction(instructions[0]))
-    print(boxes[0])
+    print(boxes)
 
 def create_box_from_instruction(instruction):
     box = Box()
-    
+    box.set_from_instruction(instruction)
     return box
+
+def split_box(box, coordinate, bound):
+    if(box.split_range(coordinate, bound)):
+        new_box = Box()
+        new_box.set
+    
+    return [box, new_box]
+
 
 def star2():
     return 0
