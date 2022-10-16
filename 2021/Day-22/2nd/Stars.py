@@ -1,5 +1,6 @@
 import time
-from instructions import *
+from Instructions import *
+from Box import *
 
 def main():
     path = "data.txt"
@@ -10,9 +11,7 @@ def main():
     instructions = get_data(path)
     print(instructions)
 
-    # time1 = time.perf_counter()
-
-    # ans1 = star1(data)
+    ans1 = star1(instructions)
     # time2 = time.perf_counter()
 
     # ans2 = star2()
@@ -42,8 +41,15 @@ def get_data(path):
             instructions.append(new_instruction)
     return instructions
 
-def star1(data):
-    return 0
+def star1(instructions):
+    boxes = []
+    boxes.append(create_box_from_instruction(instructions[0]))
+    print(boxes[0])
+
+def create_box_from_instruction(instruction):
+    box = Box()
+    
+    return box
 
 def star2():
     return 0
