@@ -42,8 +42,7 @@ Outcome of match for a set of moves is
 where 0 is a loss, 1 is a draw, 2 is a win
 """
 def star1(rounds):
-    score = sum([1 + moves[1] + 3*((moves[1]-moves[0]+1)%3) for moves in rounds])
-    return score
+    return sum([1 + moves[1] + 3*((moves[1]-moves[0]+1)%3) for moves in rounds])
 
 """
 rounds = [(0,1), (1,0), (2, 2)] <=> [(A,Y), (B,X), (C,Z)]
@@ -53,8 +52,7 @@ Solve for my move in the equation
 where 0 is rock, 1 is paper, 2 is scissors
 """
 def star2(rounds):
-    score = sum([1 + 3*moves[1] + ((moves[1]+moves[0]-1)%3) for moves in rounds])
-    return score
+    return sum([1 + 3*moves[1] + ((moves[1]+moves[0]-1)%3) for moves in rounds])
 
 def main():
     import cProfile
