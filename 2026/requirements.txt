@@ -1,0 +1,7 @@
+# 2026 venv: cd 2026 && uv venv --prompt AOC-2026 && source .venv/bin/activate && uv pip install -r requirements.txt
+# Third-party packages used in earlier years (itertools, collections, heapq, functools are stdlib).
+advent-of-code-data
+numpy
+matplotlib
+tqdm
+cvxpy
