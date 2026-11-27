@@ -37,7 +37,7 @@ Check it works: `aocd 1 2025 | head -2`.
 ## Daily use
 
 ```bash
-cp -r 2026/Day- 2026/Day-N && cd 2026/Day-N
+2026/new_day.sh N && cd 2026/Day-N   # copy the template; days 1-12 (1-25 up to 2024)
 python Stars.py        # run on your input
 python Stars.py a      # run and submit part 1
 python Stars.py b      # run and submit part 2
