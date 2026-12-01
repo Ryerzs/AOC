@@ -65,12 +65,11 @@ def format_data(raw):
     return data
     
 def star1(data):
-    data = list(sorted(data.items(), key=lambda item:item[1], reverse=True))
-
+    data = sorted(data.items(), key=lambda item:item[1], reverse=True)
     return data[0][0]*data[1][0]*data[2][0]
 
 def star2(data):
-    data = list(sorted(data.items(), key=lambda item:item[1]))
+    data = sorted(data.items(), key=lambda item:item[1])
     return data[0][0]*data[1][0]*data[2][0]
 
 def main():
